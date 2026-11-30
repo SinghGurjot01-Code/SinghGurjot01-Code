@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="110" viewBox="0 0 1000 110">
+<defs><radialGradient id="gl0" cx=".5" cy="0" r=".9"><stop offset="0" stop-color="#3a8dff" stop-opacity=".18"/><stop offset="1" stop-color="#3a8dff" stop-opacity="0"/></radialGradient><radialGradient id="gl1" cx=".5" cy="0" r=".9"><stop offset="0" stop-color="#22d3ee" stop-opacity=".18"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient><radialGradient id="gl2" cx=".5" cy="0" r=".9"><stop offset="0" stop-color="#a78bfa" stop-opacity=".18"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient><radialGradient id="gl3" cx=".5" cy="0" r=".9"><stop offset="0" stop-color="#34d399" stop-opacity=".18"/><stop offset="1" stop-color="#34d399" stop-opacity="0"/></radialGradient></defs>
+<style>.b{animation:up .8s cubic-bezier(.2,.8,.2,1) both}@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}</style>
+<g class="b" style="animation-delay:0.0s">
+<rect x="0.5" y="10.5" width="231" height="89" rx="16" fill="#0c1628" stroke="#3a8dff" stroke-opacity=".28"/>
+<rect x="0.5" y="10.5" width="231" height="89" rx="16" fill="url(#gl0)"/>
+<text x="116.0" y="58" text-anchor="middle" font="" style="font:800 32px 'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif;fill:#3a8dff">20+</text>
+<text x="116.0" y="82" text-anchor="middle" style="font:600 11px 'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif;fill:#7d92b3;letter-spacing:2.5px">PROJECTS BUILT</text>
+</g><g class="b" style="animation-delay:0.12s">
+<rect x="256.5" y="10.5" width="231" height="89" rx="16" fill="#0c1628" stroke="#22d3ee" stroke-opacity=".28"/>
+<rect x="256.5" y="10.5" width="231" height="89" rx="16" fill="url(#gl1)"/>
+<text x="372.0" y="58" text-anchor="middle" font="" style="font:800 32px 'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif;fill:#22d3ee">3+</text>
+<text x="372.0" y="82" text-anchor="middle" style="font:600 11px 'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif;fill:#7d92b3;letter-spacing:2.5px">YEARS LEARNING</text>
+</g><g class="b" style="animation-delay:0.24s">
+<rect x="512.5" y="10.5" width="231" height="89" rx="16" fill="#0c1628" stroke="#a78bfa" stroke-opacity=".28"/>
+<rect x="512.5" y="10.5" width="231" height="89" rx="16" fill="url(#gl2)"/>
+<text x="628.0" y="58" text-anchor="middle" font="" style="font:800 32px 'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif;fill:#a78bfa">2</text>
+<text x="628.0" y="82" text-anchor="middle" style="font:600 11px 'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif;fill:#7d92b3;letter-spacing:2.5px">MODELS TRAINED</text>
+</g><g class="b" style="animation-delay:0.36s">
+<rect x="768.5" y="10.5" width="231" height="89" rx="16" fill="#0c1628" stroke="#34d399" stroke-opacity=".28"/>
+<rect x="768.5" y="10.5" width="231" height="89" rx="16" fill="url(#gl3)"/>
+<text x="884.0" y="58" text-anchor="middle" font="" style="font:800 32px 'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif;fill:#34d399">BCA ’27</text>
+<text x="884.0" y="82" text-anchor="middle" style="font:600 11px 'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif;fill:#7d92b3;letter-spacing:2.5px">FINAL YEAR</text>
+</g>
+</svg>

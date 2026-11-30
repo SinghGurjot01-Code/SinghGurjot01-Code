@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="230" height="60" viewBox="0 0 230 60">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#111e36"/><stop offset="1" stop-color="#0a1322"/></linearGradient></defs>
+<style>.sh{animation:sh 3.6s ease-in-out infinite}@keyframes sh{0%,100%{opacity:.15}50%{opacity:.5}}</style>
+<rect x="1" y="1" width="228" height="58" rx="16" fill="url(#bg)" stroke="#fbbf24" stroke-opacity=".4"/>
+<rect class="sh" x="1" y="1" width="228" height="58" rx="16" fill="none" stroke="#fbbf24" stroke-width="2"/>
+<circle cx="32" cy="30" r="17" fill="#fbbf24" fill-opacity=".14" stroke="#fbbf24" stroke-opacity=".5"/>
+<text x="32" y="36" text-anchor="middle" style="font:800 16px 'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif;fill:#fbbf24">@</text>
+<text x="62" y="28" style="font:700 15px 'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif;fill:#f1f6ff">Email</text>
+<text x="62" y="46" style="font:500 11px 'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif;fill:#8aa0c2">singhgurjotpal84@gmail.com</text>
+</svg>

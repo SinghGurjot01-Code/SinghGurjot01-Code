@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="74" viewBox="0 0 1000 74">
+<defs><linearGradient id="l" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></linearGradient></defs>
+<style>
+.t{font:800 28px 'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif;fill:#f1f6ff;animation:in .8s cubic-bezier(.2,.8,.2,1) both}
+.s{font:500 14px 'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif;fill:#7d92b3;animation:in .8s .1s cubic-bezier(.2,.8,.2,1) both}
+.bar{transform-origin:0 50%;animation:grow 1.2s .2s cubic-bezier(.2,.8,.2,1) both}
+@keyframes in{from{opacity:0;transform:translateX(-14px)}to{opacity:1;transform:translateX(0)}}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+</style>
+<rect x="0" y="8" width="6" height="30" rx="3" fill="#22d3ee"/>
+<text x="22" y="33" class="t">Tech Stack</text>
+<text x="22" y="56" class="s">What I build with</text>
+<rect class="bar" x="0" y="68" width="1000" height="2" rx="1" fill="url(#l)"/>
+</svg>
